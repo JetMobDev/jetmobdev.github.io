@@ -69,5 +69,8 @@ Lista de todas as políticas de privacidade das aplicações:
 22. Vibrador Digital
     https://jetmobdev.github.io/app/vibrador_digital/privacy.html
 
+23. Wireless Blue Mouse
+    https://jetmobdev.github.io/app/wirelessbluemouse/privacy.html
+
 ====================================
 Índice completo: https://jetmobdev.github.io/politicas-privacidade.html
