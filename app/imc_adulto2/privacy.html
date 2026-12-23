@@ -25,9 +25,11 @@
 <br>Application is available to download in Google Play (<a href="https://play.google.com/store/apps/details?id=pt.JMdev.imc_adulto2">link to Application</a>).</p>
 
 <h3>What information we collect?</h3>
-<p>Application does not collect personal information like name, surname, age, place of birth, and we do not ask you to create an account.</p>
+<p>You can use the app without an account. To work, it uses the information you enter: sex, date of birth, height, weight, weight goal, optional waist and hip measurements, and optional personal notes. It is stored on your device.</p>
+<p>Signing in with Google is optional. If you do, your Google account&#039;s basic profile (name, e-mail address, profile picture and a user identifier) is received by Firebase Authentication to identify you, and the information above is synchronised as described below.</p>
+<p>Your measurements, profile and notes are not used for advertising and are not given to advertisers.</p>
 
-<p>However, the third-party services listed below may automatically collect the following data from your device:</p>
+<p>In addition, the third-party services listed below may automatically collect the following data from your device:</p>
 <ul>
 	<li><b>Advertising ID</b> (Google Advertising ID, which you can reset or delete in your device settings);</li>
 	<li><b>IP address</b> and approximate location derived from it;</li>
@@ -38,7 +40,16 @@
 
 <h3>Data you choose to send</h3>
 <ul>
-		<li>Your measurements (weight, height, waist, hips and related values) are stored on the device. If you sign in with Google to use the optional cloud backup, they are synchronised with Firebase (Google) under your account. Without signing in, nothing leaves the device.</li>
+		<li>Cloud sync (optional): if you sign in with Google, your profile (sex, date of birth, height, units and goal), your measurements and the notes you write are synchronised with Firebase (Google) under your account, over an encrypted connection, so you can use them on another device. If you do not sign in, they are not sent to us.</li>
+		<li>Export (optional): the app can save your history, including your notes, as a CSV file in the place you choose. That place may be a cloud service, such as Google Drive, if you select one. The file is not encrypted and we do not receive it.</li>
+		<li>Import (optional): the app reads only the file you select, to add its measurements to your history. The file itself is not uploaded; if you are signed in, the imported measurements are synchronised like any other.</li>
+</ul>
+
+<h3>Sensitive permissions and features</h3>
+<p>We use the following features in our App that are deemed sensitive on Google Play:</p>
+<ul>
+		<li><b>POST_NOTIFICATIONS</b><br>Optional. Shows the weigh-in reminder on the days and at the time you choose. The reminder is off by default, the permission is only requested when you turn it on, and the reminder is created on your device.</li>
+		<li><b>RECEIVE_BOOT_COMPLETED</b><br>Sets the weigh-in reminder again after the phone restarts, if you turned it on.</li>
 </ul>
 
 <h3>Advertisement</h3>
@@ -64,7 +75,10 @@
 <p>Where required by law (e.g. in the European Economic Area, the United Kingdom and Switzerland) the app asks for your consent before showing personalised ads. You can change or withdraw your consent at any time using the <b>Privacy</b> button in the app Settings, which re-opens the consent form. You can also reset or delete your advertising ID in your Android settings (Settings &gt; Privacy &gt; Ads).</p>
 
 <h3>Retention and deletion</h3>
-<p>We do not keep personal data on our own servers. Data collected by third-party services is retained according to their own policies. Data stored by the app (settings, photos and records it creates) stays only on your device and is deleted when you uninstall the app or clear its data. To delete advertising-related data, reset your advertising ID and withdraw your consent as described above.</p>
+<p>On your device: your data is kept until you delete it, clear the app&#039;s data or uninstall the app. If Android backup is turned on in your phone, Android may include the app&#039;s records in your own Google backup, which you manage in your phone settings. Files you export stay where you saved them until you delete them.</p>
+<p>In the cloud (only if you signed in): your data is kept until you delete it. In the app, open Settings &gt; Personal Data and choose &quot;Delete account and data&quot;; this removes your profile, measurements and notes from our Firebase database, together with the sign-in account (name, e-mail address and identifier). Your Google account itself is not affected. If you no longer have the app or use an older version, write to us at the e-mail below and we will delete them.</p>
+<p>Data collected by third-party services is retained according to their own policies.</p>
+<p>To delete advertising-related data, reset your advertising ID and withdraw your consent as described above.</p>
 
 <h3>Children</h3>
 <p>The app is not directed to children under 13. We do not knowingly collect personal data from children.</p>
